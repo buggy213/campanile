@@ -1,4 +1,4 @@
-#import "@preview/thesis-ucb:0.1.0": *
+#import "@preview/campanile:0.1.0": *
 
 #let title = "thesis-title"
 #let author = "thesis-author"

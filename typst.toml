@@ -1,5 +1,5 @@
 [package]
-name = "thesis-ucb"
+name = "campanile"
 version = "0.1.0"
 entrypoint = "lib.typ"
 authors = ["Joshua You <@buggy213>"]

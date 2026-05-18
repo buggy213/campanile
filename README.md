@@ -1,4 +1,4 @@
-# thesis-ucb
+# campanile
 
 This is a port of the [`ucbthesis`](https://ctan.org/pkg/ucbthesis) LaTeX package to typst.
 
